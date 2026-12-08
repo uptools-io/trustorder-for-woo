@@ -15,7 +15,7 @@
     "require-dev": {
         "giggsey/libphonenumber-for-php-lite": "9.0.42",
         "php-stubs/woocommerce-stubs": "^11.1",
-        "php-stubs/wp-cli-stubs": "^2.12",
+        "php-stubs/wp-cli-stubs": "^3.0",
         "phpcompatibility/phpcompatibility-wp": "^2.1",
         "phpstan/phpstan": "^1.11",
         "phpunit/phpunit": "^9.6",
